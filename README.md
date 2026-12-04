@@ -1,38 +1,36 @@
 # Drift Bottle
 
-**[Download the Windows PC VR demo — complete ZIP (80.42 MiB)](https://github.com/painfulmoments/Drift-Bottle-demo/releases/download/windows-pcvr-2026-12-04/DriftBottle-Windows-PCVR-2026-12-04.zip)**
+**[Download the Windows PC VR demo — complete ZIP (80.43 MiB)](https://github.com/painfulmoments/Drift-Bottle-demo/releases/download/windows-pcvr-2026-12-04-grounded/DriftBottle-Windows-PCVR-2026-12-04-Floor-Start.zip)**
 
-[Windows play guide](WINDOWS_PC_VR.md) · [Windows release notes](https://github.com/painfulmoments/Drift-Bottle-demo/releases/tag/windows-pcvr-2026-12-04) · [Standalone Quest 3 APK](https://github.com/painfulmoments/Drift-Bottle-demo/releases/tag/playtest-2026-11-25) · [Watch the demo](https://14mountain.com/research-vr-coping-hub#drift-bottle-demo)
+[Windows play guide](WINDOWS_PC_VR.md) · [Current release](https://github.com/painfulmoments/Drift-Bottle-demo/releases/tag/windows-pcvr-2026-12-04-grounded) · [Standalone Quest 3 APK](https://github.com/painfulmoments/Drift-Bottle-demo/releases/tag/playtest-2026-11-25) · [Watch the demo](https://14mountain.com/research-vr-coping-hub#drift-bottle-demo)
 
-A VR experience with English narration: pick up a bottle, carry it into the shoreline ring, follow the guided exercise, and release it toward the sea. The current Windows build runs on the PC through **Quest Link / OpenXR**. A separate standalone Quest 3 APK is also available below.
+A VR experience with English narration: pick up a bottle, carry it into the shoreline ring, follow the guided exercise, and release it toward the sea. The Windows build runs on the PC through **Quest Link / OpenXR**. A separate standalone Quest 3 APK is also available below.
 
 ## Play on Windows with Quest Link
 
-1. **[Download DriftBottle-Windows-PCVR-2026-12-04.zip](https://github.com/painfulmoments/Drift-Bottle-demo/releases/download/windows-pcvr-2026-12-04/DriftBottle-Windows-PCVR-2026-12-04.zip)**, then use **Extract All**. Open the extracted **DriftBottle-Windows-PCVR** folder.
+1. **[Download DriftBottle-Windows-PCVR-2026-12-04-Floor-Start.zip](https://github.com/painfulmoments/Drift-Bottle-demo/releases/download/windows-pcvr-2026-12-04-grounded/DriftBottle-Windows-PCVR-2026-12-04-Floor-Start.zip)**, then use **Extract All**. Open the extracted **DriftBottle-Windows-PCVR** folder.
 2. Connect Quest 3 through **Meta Horizon Link** on the PC. Set Link as the active **OpenXR runtime**, enter **Quest Link** inside the headset, and wake both Touch controllers.
 3. Double-click **DriftBottle.exe** on the PC. Keep **DriftBottle_Data**, **UnityPlayer.dll**, **MonoBleedingEdge**, and the other supplied files together.
-4. Follow the English narration, which starts about five seconds after the scene opens. Use the actual headset/headphone audio output in Windows.
+4. Once the scene opens, **wait about three seconds for the English voice guidance to begin**. Follow it throughout the experience, and **pick up a bottle only when the voice asks you to**. Picking one up early can skip some of the opening guidance.
 
-**Controls:** left thumbstick to move; right thumbstick to snap-turn; **hold Grip** near a bottle to pick it up. Carry it into the blue shoreline ring, follow the narration, then release Grip while throwing toward the water when prompted. Close the Windows window or use **Alt+F4** to exit.
+**Controls:** left thumbstick to move; right thumbstick to snap-turn; **hold Grip when prompted** to pick up a bottle. Follow the voice into the blue shoreline ring and through the practice. Release Grip during a throw toward the sea when prompted. Close the Windows window or use **Alt+F4** to exit.
 
 | Download | Runs on | How to start |
 | --- | --- | --- |
-| **Windows PC VR ZIP — 2026-12-04** | Windows x64 PC, Quest 3 through Quest Link | Extract the whole ZIP, enter Quest Link, open `DriftBottle.exe` |
+| **Windows PC VR ZIP — 2026-12-04** | Windows x64 PC, Quest 3 through Quest Link | Extract the whole ZIP, enter Quest Link, open `DriftBottle.exe`, then wait for the voice |
 | **Standalone Quest APK — 2026-11-25** | Quest 3 headset | Enable Developer Mode, install through USB/ADB, launch from Unknown Sources |
 
 The Windows ZIP needs no Unity Editor, APK installation, Developer Mode, or USB debugging. Downloads are public; no GitHub account is required. GitHub's automatic **Source code** archives do not contain the playable Windows package. Allow **500 MB free space** for the ZIP, extraction, and working room.
 
-### Windows release checks
+### December 4 Windows update
 
-The **2026-12-04** Windows update uses a compatible water rendering profile and prevents held or released bottles from blocking or lifting the player capsule. It includes the four English narration clips. The owner playtested and accepted this build before publication.
+The beach scene starts at ground level in front of the bottle table. The English opening guidance starts about three seconds after the scene appears.
 
-The native build completed with zero errors; the main scene has no missing scripts. **26 real PhysX / CharacterController checks passed**, and five packaged Direct3D 11 water captures completed without errors. These checks complement the owner playtest; they are not a claim of compatibility across every headset or PC. The distributed runtime files are unchanged from the accepted build. The older standalone APK remains available unchanged.
-
-Windows ZIP SHA-256: `4e815882bac6caa54c08494e77166650b20f765bb34f78194047a4577acdf3dd`. See [SHA256SUMS.txt](SHA256SUMS.txt) and the [Windows play guide](WINDOWS_PC_VR.md) for verification and troubleshooting.
+Windows ZIP SHA-256: `9fb184e2c141bde6d7e9eaabe9028f18eccfe910494b6d352eeac7324f5a3aa2`. See [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Standalone Quest 3 alternative
 
-Use the following route to run the APK directly on the headset. It has a separate installation procedure from the Windows PC VR ZIP.
+Use the following route to run the APK directly on the headset. Its installation procedure is separate from the Windows PC VR ZIP.
 
 ## Install on your Quest 3 from Windows
 
